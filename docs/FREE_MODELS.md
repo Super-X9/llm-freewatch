@@ -1,8 +1,8 @@
 # Free models on OpenRouter right now
 
-_Generated 2026-11-30 09:54 UTC by llm-freewatch (live OpenRouter catalog)._
+_Generated 2026-12-01 17:26 UTC by llm-freewatch (live OpenRouter catalog)._
 
-**13 free models** (prompt and completion price both $0).
+**14 free models** (prompt and completion price both $0).
 
 | Model | Context | Tool calling |
 |---|---:|:---:|
@@ -11,6 +11,7 @@ _Generated 2026-11-30 09:54 UTC by llm-freewatch (live OpenRouter catalog)._
 | `nvidia/nemotron-3-ultra-550b-a55b:free` | 1,000,000 | yes |
 | `nvidia/nemotron-3.5-lightning:free` | 1,000,000 | yes |
 | `nvidia/nemotron-3.5-super-vl:free` | 1,000,000 | yes |
+| `scaledown/toolcall:free` | 1,000,000 | yes |
 | `google/gemma-4-26b-a4b-it:free` | 262,144 | yes |
 | `google/gemma-4-31b-it:free` | 262,144 | yes |
 | `liquid/lfm-3-1.7b:free` | 262,144 | yes |
