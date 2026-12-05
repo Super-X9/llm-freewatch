@@ -1,12 +1,13 @@
 # Free models on OpenRouter right now
 
-_Generated 2026-12-04 02:00 UTC by llm-freewatch (live OpenRouter catalog)._
+_Generated 2026-12-05 09:08 UTC by llm-freewatch (live OpenRouter catalog)._
 
-**15 free models** (prompt and completion price both $0).
+**16 free models** (prompt and completion price both $0).
 
 | Model | Context | Tool calling |
 |---|---:|:---:|
 | `particle-ai/particle-1:free` | 1,048,576 | yes |
+| `stealth/tinsel-alpha` | 1,048,576 | yes |
 | `baidu/ernie-5.5-flash-preview:free` | 1,024,000 | yes |
 | `nvidia/nemotron-3-ultra-550b-a55b:free` | 1,000,000 | yes |
 | `nvidia/nemotron-3.5-lightning:free` | 1,000,000 | yes |
