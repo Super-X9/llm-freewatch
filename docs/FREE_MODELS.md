@@ -1,13 +1,12 @@
 # Free models on OpenRouter right now
 
-_Generated 2026-12-09 12:49 UTC by llm-freewatch (live OpenRouter catalog)._
+_Generated 2026-12-10 15:24 UTC by llm-freewatch (live OpenRouter catalog)._
 
-**15 free models** (prompt and completion price both $0).
+**14 free models** (prompt and completion price both $0).
 
 | Model | Context | Tool calling |
 |---|---:|:---:|
 | `meta/muse-ember-1.1:free` | 1,048,576 | yes |
-| `particle-ai/particle-1:free` | 1,048,576 | yes |
 | `nvidia/nemotron-3-ultra-550b-a55b:free` | 1,000,000 | yes |
 | `nvidia/nemotron-3.5-lightning:free` | 1,000,000 | yes |
 | `nvidia/nemotron-3.5-super-vl:free` | 1,000,000 | yes |
