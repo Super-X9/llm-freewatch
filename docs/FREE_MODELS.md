@@ -1,11 +1,12 @@
 # Free models on OpenRouter right now
 
-_Generated 2026-12-18 06:39 UTC by llm-freewatch (live OpenRouter catalog)._
+_Generated 2026-12-19 06:16 UTC by llm-freewatch (live OpenRouter catalog)._
 
-**17 free models** (prompt and completion price both $0).
+**18 free models** (prompt and completion price both $0).
 
 | Model | Context | Tool calling |
 |---|---:|:---:|
+| `prime-intellect/intellect-4:free` | 1,048,576 | yes |
 | `z-ai/glm-5.3:free` | 1,048,576 | yes |
 | `~z-ai/glm-latest:free` | 1,048,576 | yes |
 | `nvidia/nemotron-3-ultra-550b-a55b:free` | 1,000,000 | yes |
