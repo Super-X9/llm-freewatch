@@ -1,6 +1,6 @@
 # Free models on OpenRouter right now
 
-_Generated 2026-12-21 07:18 UTC by llm-freewatch (live OpenRouter catalog)._
+_Generated 2026-12-22 07:35 UTC by llm-freewatch (live OpenRouter catalog)._
 
 **18 free models** (prompt and completion price both $0).
 
