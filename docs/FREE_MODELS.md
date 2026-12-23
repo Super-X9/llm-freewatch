@@ -1,11 +1,12 @@
 # Free models on OpenRouter right now
 
-_Generated 2026-12-22 07:35 UTC by llm-freewatch (live OpenRouter catalog)._
+_Generated 2026-12-23 07:17 UTC by llm-freewatch (live OpenRouter catalog)._
 
 **18 free models** (prompt and completion price both $0).
 
 | Model | Context | Tool calling |
 |---|---:|:---:|
+| `particle-ai/particle-1:free` | 1,048,576 | yes |
 | `prime-intellect/intellect-4:free` | 1,048,576 | yes |
 | `z-ai/glm-5.3:free` | 1,048,576 | yes |
 | `~z-ai/glm-latest:free` | 1,048,576 | yes |
@@ -20,7 +21,6 @@ _Generated 2026-12-22 07:35 UTC by llm-freewatch (live OpenRouter catalog)._
 | `~recursive/flint-latest:free` | 262,144 | yes |
 | `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | 256,000 | yes |
 | `openrouter/free` | 200,000 | yes |
-| `scaledown/toolcall-fast:free` | 100,000 | yes |
 | `google/lyria-3-clip-preview` | 1,048,576 | no |
 | `google/lyria-3-pro-preview` | 1,048,576 | no |
 | `google/lyria-4` | 1,048,576 | no |
